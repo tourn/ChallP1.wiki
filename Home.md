@@ -1,2 +1,2 @@
 Welcome to the AkkaStarterKit wiki!
-file:///C:/Users/wgi/Pictures/iCloud%20Photos/Shared/Fast%20and%20furious/01fe87e60e4a79009541cbdb9a239576c97de4035f.jpg
+![](https://github.com/FastAndFurious/AkkaStarterKit/blob/master/images/016a8e8515be80bb3de409542b42d865f9043d472a.jpg)
